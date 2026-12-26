@@ -25,6 +25,8 @@ def validate(text):
         problems.append("line must be a single line")
     if "12%" not in text:
         problems.append("the excuse never mentions dying at 12%")
+    if not text.endswith("."):
+        problems.append("the excuse should land as one finished sentence")
     return problems
 
 
